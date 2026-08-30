@@ -1,0 +1,785 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>BharatPlay Data Collection & Safety</title>
+
+<meta name="description"
+      content="BharatPlay Data Collection, Storage and Safety Information.">
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f5f7f5;
+        color: #202124;
+        line-height: 1.75;
+        font-weight: 500;
+    }
+
+    /* Indian Tricolor */
+    .tricolor {
+        height: 7px;
+        display: flex;
+        width: 100%;
+    }
+
+    .saffron {
+        flex: 1;
+        background: #ff9933;
+    }
+
+    .white {
+        flex: 1;
+        background: #ffffff;
+    }
+
+    .green {
+        flex: 1;
+        background: #138808;
+    }
+
+    header {
+        background: #ffffff;
+        text-align: center;
+        padding: 45px 20px;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    .brand {
+        margin: 0;
+        font-size: 44px;
+        font-weight: 900;
+        letter-spacing: -1px;
+    }
+
+    .brand .bharat {
+        color: #ff9933;
+    }
+
+    .brand .play {
+        color: #138808;
+    }
+
+    header p {
+        margin: 10px 0 0;
+        color: #4b5563;
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+    .chakra {
+        width: 40px;
+        height: 40px;
+        border: 3px solid #000080;
+        border-radius: 50%;
+        margin: 20px auto 0;
+        position: relative;
+    }
+
+    .chakra::before {
+        content: "";
+        position: absolute;
+        width: 8px;
+        height: 8px;
+        background: #000080;
+        border-radius: 50%;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .container {
+        width: 92%;
+        max-width: 960px;
+        margin: 35px auto;
+        background: #ffffff;
+        padding: 42px;
+        border-radius: 14px;
+        box-shadow: 0 6px 28px rgba(0, 0, 0, 0.07);
+    }
+
+    .intro {
+        padding: 22px;
+        margin-bottom: 30px;
+        background: linear-gradient(
+            90deg,
+            rgba(255,153,51,0.10),
+            #ffffff,
+            rgba(19,136,8,0.10)
+        );
+        border-left: 5px solid #ff9933;
+        border-right: 5px solid #138808;
+        border-radius: 8px;
+    }
+
+    h2 {
+        margin-top: 40px;
+        padding-bottom: 9px;
+        border-bottom: 2px solid #e5e7eb;
+        color: #17202a;
+        font-size: 25px;
+        font-weight: 900;
+    }
+
+    h3 {
+        margin-top: 26px;
+        color: #263238;
+        font-size: 19px;
+        font-weight: 900;
+    }
+
+    strong {
+        font-weight: 900;
+    }
+
+    ul {
+        padding-left: 25px;
+    }
+
+    li {
+        margin: 8px 0;
+    }
+
+    .box {
+        background: #fafafa;
+        border: 1px solid #e1e5e8;
+        border-left: 5px solid #138808;
+        border-radius: 8px;
+        padding: 20px;
+        margin: 18px 0;
+    }
+
+    .google-box {
+        border-left: 5px solid #ff9933;
+    }
+
+    .important {
+        background: #fff8f0;
+        border-left: 5px solid #ff9933;
+        padding: 18px 20px;
+        border-radius: 8px;
+        margin: 20px 0;
+    }
+
+    a {
+        color: #0b6e4f;
+        font-weight: 800;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    .back {
+        display: inline-block;
+        margin-top: 35px;
+        padding: 13px 20px;
+        background: #17202a;
+        color: #ffffff;
+        border-radius: 8px;
+        font-weight: 800;
+    }
+
+    .back:hover {
+        text-decoration: none;
+        opacity: 0.9;
+    }
+
+    footer {
+        margin-top: 30px;
+        background: #ffffff;
+        border-top: 1px solid #e5e7eb;
+        text-align: center;
+        padding: 28px 15px;
+        color: #5f6368;
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+    .footer-line {
+        height: 4px;
+        max-width: 300px;
+        margin: 0 auto 18px;
+        display: flex;
+    }
+
+    .footer-line div {
+        flex: 1;
+    }
+
+    .footer-saffron {
+        background: #ff9933;
+    }
+
+    .footer-white {
+        background: #ffffff;
+        border-top: 1px solid #ddd;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .footer-green {
+        background: #138808;
+    }
+
+    @media (max-width: 600px) {
+
+        header {
+            padding: 38px 18px;
+        }
+
+        .brand {
+            font-size: 36px;
+        }
+
+        .container {
+            width: 94%;
+            padding: 24px 20px;
+            margin: 22px auto;
+        }
+
+        h2 {
+            font-size: 22px;
+        }
+
+        h3 {
+            font-size: 18px;
+        }
+
+        body {
+            font-size: 15px;
+        }
+    }
+</style>
+
+</head><body><div class="tricolor">
+    <div class="saffron"></div>
+    <div class="white"></div>
+    <div class="green"></div>
+</div><header><h1 class="brand">
+    <span class="bharat">Bharat</span><span class="play">Play</span>
+</h1>
+
+<p>
+    Data Collection &amp; Safety
+</p>
+
+<div class="chakra"></div>
+
+</header><main class="container"><div class="intro">
+
+    <p>
+        <strong>
+            BharatPlay is an Indian video-sharing and video-streaming
+            platform designed to provide users with a place to watch,
+            create, upload, and share video content.
+        </strong>
+    </p>
+
+    <p>
+        This page explains what types of information BharatPlay may
+        process, why that information is needed, and how Google
+        Firebase services may be used to support account
+        authentication and application infrastructure.
+    </p>
+
+</div>
+
+
+<h2>1. Account Information</h2>
+
+<div class="box">
+
+    <p>
+        When you create or use a BharatPlay account, information
+        associated with your account may be processed.
+    </p>
+
+    <strong>Examples include:</strong>
+
+    <ul>
+        <li>Name</li>
+        <li>Email address</li>
+        <li>Mobile phone number</li>
+        <li>Date of birth or age information</li>
+        <li>Username</li>
+        <li>Profile photo</li>
+        <li>BharatPlay user ID</li>
+        <li>Authentication information</li>
+    </ul>
+
+    <strong>Purpose:</strong>
+
+    <p>
+        Account creation, authentication, account management,
+        security, and providing account-based features.
+    </p>
+
+</div>
+
+
+<h2>2. Google and Firebase Account Services</h2>
+
+<div class="box google-box">
+
+    <p>
+        BharatPlay uses Google Firebase services for application
+        infrastructure and authentication.
+    </p>
+
+    <p>
+        Depending on the sign-in methods enabled in BharatPlay,
+        users may be able to authenticate using supported Google
+        sign-in methods, phone verification, or other supported
+        authentication methods.
+    </p>
+
+    <p>
+        Firebase Authentication can process information required
+        to securely authenticate and identify a BharatPlay user.
+    </p>
+
+    <strong>Purpose:</strong>
+
+    <p>
+        Secure sign-in, account authentication, user identification,
+        account management, and protection of user accounts.
+    </p>
+
+</div>
+
+
+<h2>3. Video Upload Data</h2>
+
+<div class="box">
+
+    <p>
+        When a user chooses to upload a video to BharatPlay,
+        the selected video and information associated with that
+        upload may be processed.
+    </p>
+
+    <strong>Examples include:</strong>
+
+    <ul>
+        <li>Video files</li>
+        <li>Video thumbnails</li>
+        <li>Video title</li>
+        <li>Video description</li>
+        <li>Uploaded images</li>
+        <li>Other information voluntarily provided with the video</li>
+    </ul>
+
+    <strong>Purpose:</strong>
+
+    <p>
+        Uploading, storing, processing, streaming, displaying,
+        and delivering video content.
+    </p>
+
+</div>
+
+
+<h2>4. Photos, Videos and Files</h2>
+
+<div class="box">
+
+    <p>
+        BharatPlay may access photos, videos, or supported files
+        that a user specifically selects for an upload or related
+        feature.
+    </p>
+
+    <p>
+        The selected content may be transferred to the services
+        used by BharatPlay for processing, storage, playback,
+        delivery, or other requested functionality.
+    </p>
+
+</div>
+
+
+<h2>5. Camera and Microphone</h2>
+
+<div class="box">
+
+    <h3>Camera</h3>
+
+    <p>
+        Camera access may be requested when a user chooses to
+        record video or take photos using BharatPlay.
+    </p>
+
+    <h3>Microphone</h3>
+
+    <p>
+        Microphone access may be requested when a user chooses
+        to record audio as part of video content.
+    </p>
+
+    <p>
+        These permissions are requested through the Android
+        operating system when the relevant feature requires
+        access.
+    </p>
+
+</div>
+
+
+<h2>6. Watch and Interaction Data</h2>
+
+<div class="box">
+
+    <strong>Information may include:</strong>
+
+    <ul>
+        <li>Videos watched</li>
+        <li>Watch history</li>
+        <li>Search activity</li>
+        <li>Likes and reactions</li>
+        <li>Comments</li>
+        <li>Replies</li>
+        <li>Subscriptions</li>
+        <li>Follows</li>
+        <li>Content uploaded</li>
+        <li>Interactions with BharatPlay features</li>
+    </ul>
+
+    <strong>Purpose:</strong>
+
+    <p>
+        Providing platform functionality, content discovery,
+        recommendations, personalization, security, and improving
+        the BharatPlay experience.
+    </p>
+
+</div>
+
+
+<h2>7. Device and Technical Information</h2>
+
+<div class="box">
+
+    <strong>Information may include:</strong>
+
+    <ul>
+        <li>Device model</li>
+        <li>Operating system and version</li>
+        <li>BharatPlay app version</li>
+        <li>IP address</li>
+        <li>Network information</li>
+        <li>Crash information</li>
+        <li>Diagnostic information</li>
+        <li>Advertising identifiers where applicable</li>
+    </ul>
+
+    <strong>Purpose:</strong>
+
+    <p>
+        Security, troubleshooting, diagnostics, analytics,
+        application performance, and advertising where applicable.
+    </p>
+
+</div>
+
+
+<h2>8. Data Storage</h2>
+
+<div class="box">
+
+    <p>
+        BharatPlay may use Google Firebase and other cloud services
+        that are actually integrated into the application to process
+        and store information required to operate the platform.
+    </p>
+
+    <p>
+        Account-related information may be handled through Firebase
+        services, while video files and other user-generated content
+        may be stored using the cloud storage infrastructure selected
+        and configured by BharatPlay.
+    </p>
+
+    <p>
+        The specific storage system used for each category of data
+        may depend on the technical architecture of BharatPlay.
+    </p>
+
+</div>
+
+
+<h2>9. Data Security</h2>
+
+<div class="box">
+
+    <p>
+        BharatPlay takes reasonable technical and organizational
+        measures designed to protect user information from
+        unauthorized access, misuse, loss, alteration, or disclosure.
+    </p>
+
+    <p>
+        Where supported, information transmitted between BharatPlay
+        and its services may use encrypted connections such as
+        HTTPS/TLS.
+    </p>
+
+    <p>
+        No internet transmission or electronic storage system can
+        be guaranteed to be completely secure.
+    </p>
+
+</div>
+
+
+<h2>10. Advertising Data</h2>
+
+<div class="box">
+
+    <p>
+        BharatPlay may display advertisements through advertising
+        services integrated into the application.
+    </p>
+
+    <p>
+        Depending on the advertising provider used, certain
+        advertising-related information may be processed, including
+        device information, advertising identifiers, approximate
+        location where permitted, and advertising interactions.
+    </p>
+
+    <p>
+        Advertising data is handled according to applicable laws,
+        Google Play requirements, and the policies of the advertising
+        services used by BharatPlay.
+    </p>
+
+</div>
+
+
+<h2>11. Why BharatPlay Uses Data</h2>
+
+<ul>
+
+    <li>
+        To create and manage user accounts
+    </li>
+
+    <li>
+        To authenticate users securely
+    </li>
+
+    <li>
+        To upload and store videos
+    </li>
+
+    <li>
+        To stream and deliver video content
+    </li>
+
+    <li>
+        To provide likes, comments, subscriptions, and follows
+    </li>
+
+    <li>
+        To provide search and content discovery
+    </li>
+
+    <li>
+        To provide video recommendations
+    </li>
+
+    <li>
+        To improve application performance
+    </li>
+
+    <li>
+        To detect fraud, spam, and abuse
+    </li>
+
+    <li>
+        To maintain platform security
+    </li>
+
+    <li>
+        To provide analytics and diagnostics
+    </li>
+
+    <li>
+        To display advertisements where applicable
+    </li>
+
+    <li>
+        To comply with applicable laws
+    </li>
+
+</ul>
+
+
+<h2>12. Data Sharing</h2>
+
+<div class="box">
+
+    <p>
+        BharatPlay may provide information to technology and service
+        providers when reasonably necessary to operate the platform.
+    </p>
+
+    <p>
+        These providers may support authentication, cloud
+        infrastructure, storage, analytics, diagnostics, advertising,
+        security, and other services used by BharatPlay.
+    </p>
+
+    <p>
+        Information may also be disclosed when required by applicable
+        law, legal process, court order, governmental request, or
+        where necessary to protect the security and rights of
+        BharatPlay and its users.
+    </p>
+
+</div>
+
+
+<h2>13. Data Retention</h2>
+
+<div class="box">
+
+    <p>
+        BharatPlay may retain information for as long as reasonably
+        necessary to provide its services, maintain accounts,
+        protect platform security, prevent abuse, resolve disputes,
+        and comply with legal obligations.
+    </p>
+
+    <p>
+        Retention periods may differ depending on the type of data
+        and the reason it is being processed.
+    </p>
+
+</div>
+
+
+<h2>14. Account and Data Deletion</h2>
+
+<div class="important">
+
+    <p>
+        Users may request deletion of their BharatPlay account and
+        associated personal information through the account deletion
+        process provided by BharatPlay.
+    </p>
+
+    <p>
+        When deletion is completed, information that is required to
+        be deleted will be deleted or de-identified, subject to
+        applicable legal, security, fraud-prevention, and regulatory
+        requirements.
+    </p>
+
+    <p>
+        Certain information may be retained when retention is
+        required by law or reasonably necessary for security,
+        fraud prevention, dispute resolution, or legal compliance.
+    </p>
+
+</div>
+
+
+<h2>15. User Control</h2>
+
+<ul>
+
+    <li>
+        Users can manage supported account information.
+    </li>
+
+    <li>
+        Users can control camera and microphone permissions through
+        Android device settings.
+    </li>
+
+    <li>
+        Users can control access to selected photos, videos, and
+        files through available Android permissions and app features.
+    </li>
+
+    <li>
+        Users can request account deletion.
+    </li>
+
+    <li>
+        Users can manage available notification and advertising
+        preferences.
+    </li>
+
+</ul>
+
+
+<h2>16. Children's Privacy</h2>
+
+<p>
+    BharatPlay operates in accordance with applicable age
+    restrictions and privacy laws.
+</p>
+
+<p>
+    We do not knowingly collect personal information from children
+    in circumstances where such collection is prohibited by
+    applicable law.
+</p>
+
+
+<h2>17. Important Information About Third-Party Services</h2>
+
+<p>
+    BharatPlay may rely on third-party technology and infrastructure
+    providers to operate its services. These providers may process
+    information on behalf of BharatPlay according to the services
+    they provide and their applicable terms and policies.
+</p>
+
+<p>
+    The third-party services actually integrated into BharatPlay may
+    change as the application develops. This page will be updated
+    when material changes are made to BharatPlay's data practices.
+</p>
+
+
+<h2>18. Contact BharatPlay</h2>
+
+<p>
+    For questions, privacy concerns, or data-related requests,
+    please contact BharatPlay:
+</p>
+
+<p>
+    <strong>Privacy Email:</strong>
+    <a href="mailto:PUT-YOUR-REAL-EMAIL-HERE">
+        PUT-YOUR-REAL-EMAIL-HERE
+    </a>
+</p>
+
+
+<a class="back" href="index.html">
+    ← Back to BharatPlay Privacy Policy
+</a>
+
+</main><footer><div class="footer-line">
+    <div class="footer-saffron"></div>
+    <div class="footer-white"></div>
+    <div class="footer-green"></div>
+</div>
+
+© 2026 BharatPlay. All rights reserved.
+
+</footer></body>
+</html>
