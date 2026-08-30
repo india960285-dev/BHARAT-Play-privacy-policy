@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BharatPlay Privacy Policy</title>
+
+    <meta name="description"
+          content="Privacy Policy for BharatPlay - A video sharing and streaming platform.">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            color: #202124;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            padding: 45px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+            font-size: 38px;
+        }
+
+        header p {
+            margin: 0;
+            color: #d1d5db;
+            font-size: 16px;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 950px;
+            margin: 35px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 14px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+        }
+
+        h2 {
+            margin-top: 35px;
+            color: #111827;
+            font-size: 25px;
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #374151;
+            margin-top: 25px;
+        }
+
+        p {
+            margin: 12px 0;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin: 7px 0;
+        }
+
+        .notice {
+            background: #f3f4f6;
+            border-left: 4px solid #111827;
+            padding: 15px 18px;
+            margin: 20px 0;
+            border-radius: 6px;
+        }
+
+        .last-updated {
+            font-size: 14px;
+            color: #6b7280;
+        }
+
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            color: #6b7280;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            .container {
+                width: 94%;
+                padding: 22px;
+                margin: 20px auto;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>BharatPlay Privacy Policy</h1>
+    <p>Your privacy and data protection are important to us.</p>
+</header>
+
+<main class="container">
+
+    <p class="last-updated">
+        <strong>Last Updated:</strong> August 30, 2026
+    </p>
+
+    <div class="notice">
+        This Privacy Policy explains how BharatPlay collects, uses, stores,
+        protects, and may share information when you use the BharatPlay
+        mobile application, website, and related services.
+    </div>
+
+
+    <h2>1. Introduction</h2>
+
+    <p>
+        BharatPlay is a video-sharing and video-streaming platform that allows
+        users to discover, watch, upload, publish, interact with, and share
+        video content.
+    </p>
+
+    <p>
+        By using BharatPlay, you acknowledge that you have read and understood
+        this Privacy Policy.
+    </p>
+
+
+    <h2>2. Information We Collect</h2>
+
+    <p>
+        Depending on how you use BharatPlay, we may collect the following
+        categories of information.
+    </p>
+
+
+    <h3>2.1 Account Information</h3>
+
+    <ul>
+        <li>Name</li>
+        <li>Date of birth or age information</li>
+        <li>Mobile phone number</li>
+        <li>Email address</li>
+        <li>Username</li>
+        <li>Profile photo</li>
+        <li>Account and user ID</li>
+        <li>Authentication information</li>
+    </ul>
+
+
+    <h3>2.2 User-Generated Content</h3>
+
+    <p>
+        When you use BharatPlay to create or upload content, we may collect
+        and process:
+    </p>
+
+    <ul>
+        <li>Videos</li>
+        <li>Photos and thumbnails</li>
+        <li>Video titles</li>
+        <li>Video descriptions</li>
+        <li>Comments</li>
+        <li>Replies</li>
+        <li>Channel or profile information</li>
+        <li>Other content that you voluntarily submit</li>
+    </ul>
+
+
+    <h3>2.3 App Activity</h3>
+
+    <p>
+        We may collect information about your interactions with BharatPlay,
+        such as:
+    </p>
+
+    <ul>
+        <li>Videos viewed</li>
+        <li>Watch history</li>
+        <li>Search activity</li>
+        <li>Likes and dislikes</li>
+        <li>Comments and replies</li>
+        <li>Subscriptions or follows</li>
+        <li>Content you upload</li>
+        <li>Interactions with features of the application</li>
+    </ul>
+
+
+    <h3>2.4 Device and Technical Information</h3>
+
+    <p>
+        We may automatically collect certain technical information when you
+        use BharatPlay, including where applicable:
+    </p>
+
+    <ul>
+        <li>Device type and model</li>
+        <li>Operating system and version</li>
+        <li>Application version</li>
+        <li>IP address</li>
+        <li>Network information</li>
+        <li>Crash and diagnostic information</li>
+        <li>Device identifiers or advertising identifiers where permitted</li>
+    </ul>
+
+
+    <h2>3. Camera and Microphone Permissions</h2>
+
+    <p>
+        BharatPlay may request access to your device camera and microphone
+        when you choose to record or create video content.
+    </p>
+
+    <p>
+        Camera access may be used to capture photos or videos, while
+        microphone access may be used to record audio with your videos.
+    </p>
+
+    <p>
+        These permissions are requested through the operating system and
+        can generally be controlled through your device settings.
+    </p>
+
+
+    <h2>4. Photos, Videos and Files</h2>
+
+    <p>
+        If you choose to upload content from your device, BharatPlay may
+        access the photos, videos, or files that you select for upload.
+    </p>
+
+    <p>
+        BharatPlay does not need access to every file on your device merely
+        because you use the application. Access may be limited to content
+        that you choose to provide to the application, subject to the
+        permissions and technologies used by the application.
+    </p>
+
+
+    <h2>5. How We Use Information</h2>
+
+    <p>
+        We may use collected information for purposes including:
+    </p>
+
+    <ul>
+        <li>Creating and managing user accounts</li>
+        <li>Authenticating users</li>
+        <li>Providing video streaming and playback</li>
+        <li>Uploading and storing user content</li>
+        <li>Displaying profiles and channels</li>
+        <li>Providing likes, comments, subscriptions and follows</li>
+        <li>Providing search functionality</li>
+        <li>Personalizing content and recommendations</li>
+        <li>Improving application performance</li>
+        <li>Detecting and preventing fraud or abuse</li>
+        <li>Protecting the security of BharatPlay</li>
+        <li>Providing customer support</li>
+        <li>Understanding how users interact with our services</li>
+        <li>Providing analytics</li>
+        <li>Displaying advertisements where applicable</li>
+        <li>Complying with applicable laws and legal obligations</li>
+    </ul>
+
+
+    <h2>6. Public Content</h2>
+
+    <p>
+        BharatPlay allows users to publish content on the platform.
+        If you choose to make a video, comment, profile, or other information
+        public, that information may be visible to other BharatPlay users
+        and potentially accessible through the internet.
+    </p>
+
+    <p>
+        You should avoid publishing personal information that you do not
+        want other people to see.
+    </p>
+
+
+    <h2>7. Video Recommendations and Personalization</h2>
+
+    <p>
+        BharatPlay may use information about your activity, such as videos
+        you watch, searches, likes, subscriptions, and interactions, to
+        improve content discovery and provide recommendations.
+    </p>
+
+
+    <h2>8. Third-Party Service Providers</h2>
+
+    <p>
+        BharatPlay may use third-party service providers to operate,
+        maintain, secure, analyze, and improve the platform.
+    </p>
+
+    <p>
+        Depending on the services actually integrated into BharatPlay,
+        these providers may include services for:
+    </p>
+
+    <ul>
+        <li>User authentication</li>
+        <li>Cloud storage</li>
+        <li>Video storage and delivery</li>
+        <li>Database services</li>
+        <li>Analytics</li>
+        <li>Crash reporting</li>
+        <li>Advertising</li>
+        <li>Security and fraud prevention</li>
+    </ul>
+
+    <p>
+        Third-party providers may process information according to their own
+        privacy policies and applicable agreements.
+    </p>
+
+
+    <h2>9. Firebase and Authentication</h2>
+
+    <p>
+        If Firebase services are used by BharatPlay, Firebase may be used
+        for functions such as authentication, account management, analytics,
+        crash reporting, or other application services.
+    </p>
+
+    <p>
+        Depending on the authentication methods enabled, users may be able
+        to authenticate using phone verification, email/password, or
+        supported third-party sign-in methods.
+    </p>
+
+
+    <h2>10. Cloud Storage and Video Processing</h2>
+
+    <p>
+        Videos and other content uploaded by users may be processed and
+        stored using cloud infrastructure or storage providers.
+    </p>
+
+    <p>
+        Uploaded content may be processed for purposes such as storage,
+        transcoding, thumbnail generation, delivery, moderation, security,
+        and playback.
+    </p>
+
+
+    <h2>11. Advertising</h2>
+
+    <p>
+        BharatPlay may display advertisements to support the operation and
+        development of the platform.
+    </p>
+
+    <p>
+        If advertising services are integrated into the application,
+        advertising providers may process certain information, such as
+        advertising identifiers, device information, approximate location
+        where permitted, and advertising interaction information, subject
+        to applicable laws and the provider's policies.
+    </p>
+
+
+    <h2>12. Analytics</h2>
+
+    <p>
+        BharatPlay may use analytics technologies to understand application
+        usage, performance, crashes, and general user interaction.
+    </p>
+
+    <p>
+        Analytics information may help us identify technical problems,
+        improve features, and make BharatPlay more reliable.
+    </p>
+
+
+    <h2>13. Sharing of Information</h2>
+
+    <p>
+        We do not sell your personal information merely for the purpose of
+        selling personal information.
+    </p>
+
+    <p>
+        Information may be shared with service providers and other parties
+        where reasonably necessary to operate BharatPlay, provide requested
+        services, protect users and the platform, or comply with legal
+        requirements.
+    </p>
+
+    <p>
+        We may disclose information when required by applicable law,
+        regulation, legal process, court order, or governmental request.
+    </p>
+
+
+    <h2>14. Data Security</h2>
+
+    <p>
+        We take reasonable technical and organizational measures designed
+        to protect information against unauthorized access, loss, misuse,
+        alteration, or disclosure.
+    </p>
+
+    <p>
+        However, no internet transmission or electronic storage system can
+        be guaranteed to be completely secure.
+    </p>
+
+
+    <h2>15. Data Retention</h2>
+
+    <p>
+        We may retain information for as long as reasonably necessary to
+        provide BharatPlay services, maintain accounts, comply with legal
+        obligations, resolve disputes, enforce agreements, prevent abuse,
+        and maintain legitimate business records.
+    </p>
+
+
+    <h2>16. Account Deletion</h2>
+
+    <p>
+        BharatPlay intends to provide users with a method to request deletion
+        of their account and associated personal information, subject to
+        applicable legal, security, and operational requirements.
+    </p>
+
+    <p>
+        Certain information may need to be retained where required by law
+        or reasonably necessary for legitimate purposes such as fraud
+        prevention, security, dispute resolution, or legal compliance.
+    </p>
+
+
+    <h2>17. Children's Privacy</h2>
+
+    <p>
+        BharatPlay is intended to be used in accordance with applicable
+        age requirements and laws.
+    </p>
+
+    <p>
+        We do not knowingly collect personal information from children in
+        circumstances where such collection is prohibited by applicable law.
+        If you believe that a child has provided personal information to us
+        in violation of applicable requirements, please contact us.
+    </p>
+
+
+    <h2>18. User Responsibilities</h2>
+
+    <p>
+        Users are responsible for the information and content they choose
+        to upload or publish on BharatPlay.
+    </p>
+
+    <p>
+        Users should not upload sensitive personal information belonging to
+        themselves or another person unless they have an appropriate legal
+        basis and permission to do so.
+    </p>
+
+
+    <h2>19. Your Privacy Choices</h2>
+
+    <p>
+        Depending on applicable law and the features available in BharatPlay,
+        you may have rights or choices relating to your personal information,
+        including:
+    </p>
+
+    <ul>
+        <li>Accessing certain account information</li>
+        <li>Correcting inaccurate information</li>
+        <li>Updating account information</li>
+        <li>Deleting your account</li>
+        <li>Managing certain device permissions</li>
+        <li>Managing notification preferences</li>
+        <li>Managing advertising preferences where available</li>
+    </ul>
+
+
+    <h2>20. Permissions</h2>
+
+    <p>
+        BharatPlay may request device permissions only when a feature
+        requires them.
+    </p>
+
+    <p>
+        Examples may include:
+    </p>
+
+    <ul>
+        <li>Camera - for recording content</li>
+        <li>Microphone - for recording audio</li>
+        <li>Photos/Videos/Files - for selecting content to upload</li>
+        <li>Notifications - for relevant app notifications, where enabled</li>
+    </ul>
+
+
+    <h2>21. Changes to This Privacy Policy</h2>
+
+    <p>
+        We may update this Privacy Policy from time to time to reflect
+        changes in BharatPlay, technology, legal requirements, or our
+        practices.
+    </p>
+
+    <p>
+        When changes are made, the updated version will be published on
+        this page with a revised "Last Updated" date.
+    </p>
+
+
+    <h2>22. Contact Us</h2>
+
+    <p>
+        If you have questions, concerns, or requests regarding this Privacy
+        Policy or your personal information, you can contact BharatPlay:
+    </p>
+
+    <ul>
+        <li><strong>Application:</strong> BharatPlay</li>
+
+        <li>
+            <strong>Email:</strong>
+            <a href="mailto:YOUR-EMAIL@example.com">
+                YOUR-EMAIL@example.com
+            </a>
+        </li>
+
+        <li>
+            <strong>Website:</strong>
+            <a href="https://YOUR-DOMAIN.com" target="_blank">
+                YOUR-DOMAIN.com
+            </a>
+        </li>
+    </ul>
+
+
+    <h2>23. Consent</h2>
+
+    <p>
+        By using BharatPlay, you acknowledge that you have read and understood
+        this Privacy Policy and agree to the processing of information as
+        described in this policy, subject to applicable law.
+    </p>
+
+</main>
+
+
+<footer>
+    © 2026 BharatPlay. All rights reserved.
+</footer>
+
+</body>
+</html>
